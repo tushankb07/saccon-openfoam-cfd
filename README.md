@@ -1,6 +1,6 @@
 # CFD Analysis of the SACCON Flying Wing (OpenFOAM 12)
 
-Steady RANS aerodynamic analysis ($\alpha = 0^\circ\text{--}10^\circ$) of a cambered, reflexed SACCON flying wing conducted in **OpenFOAM 12** using an automated Python workflow.
+Steady RANS aerodynamic analysis ($\alpha = 0^\circ\text{--}10^\circ$) of a cambered, reflexed SACCON flying wing conducted in **OpenFOAM 12** using a scripted angle-of-attack sweep workflow.
 
 ## Overview
 - **Geometry:** $43^\circ$ leading-edge sweep planform ($b = 1.682\text{ m}$, $S = 0.888\text{ m}^2$, $AR = 3.19$, $\text{MAC} = 0.651\text{ m}$) with NACA 241-series reflexed camber ($4.4\%$ root to $3.6\%$ tip) and $2^\circ$ tip washout.

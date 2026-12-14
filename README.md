@@ -24,6 +24,5 @@ Steady RANS aerodynamic analysis ($\alpha = 0^\circ\text{--}10^\circ$) of a camb
 
 
 ## Repository Contents
-- `docs/SACCON_CFD_Report.pdf` — Full 6-page technical report covering setup, polars, surface $C_p$, streamlines, tip-vortex roll-up, and convergence history.
-- `results/summary.csv` — Converged aerodynamic force and moment coefficients ($0^\circ\text{--}10^\circ$).
-- `results/` — Extracted aerodynamic polar and flow-field figures from the report.
+- `SACCON_CFD_Report.pdf` – Full 6-page technical report covering setup, polars, surface $C_p$, streamlines, tip-vortex roll-up, and convergence history.
+- `summary.csv` – Converged aerodynamic force and moment coefficients ($0^\circ\text{--}10^\circ$).
